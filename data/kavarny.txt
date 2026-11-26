@@ -1,0 +1,16 @@
+nazev	mesto	cena_espresso	hodnoceni	datum_navstevy
+Kavárna U Lípy	Praha	62,50	4,5	12.01.2026
+Èerný šálek	Brno	54,90	4,3	14.01.2026
+Kavárna Na Rùžku	Ostrava	49,50	3,9	16.01.2026
+Café Sluníèko	Plzeò	58,00	4,6	18.01.2026
+Voòavé zrno	Praha	69,90	4,8	20.01.2026
+Kávový dvùr	Olomouc	52,50	4,1	22.01.2026
+Café Ptáèek	Brno	57,50		24.01.2026
+Kavárna U Øeky	Praha	64,50	4,4	26.01.2026
+Modrá konvièka	Ostrava	46,90	3,8	28.01.2026
+Kavárna Pod Vìží	Olomouc	55,50	4,7	30.01.2026
+Šálek štìstí	Plzeò	59,90	4,2	02.02.2026
+Café Vlaštovka	Brno	61,50	4,9	04.02.2026
+Rùžová zahrada	Praha	72,50	4,6	06.02.2026
+Kavárna U Mostu	Ostrava	50,50	4,0	08.02.2026
+Kávová pohádka	Olomouc	56,90	4,5	10.02.2026
