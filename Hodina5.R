@@ -13,3 +13,4 @@ library(readxl)
 
 readLines("R_ukoly/R_tabulky.csv", n =3)
 
+
